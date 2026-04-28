@@ -1,6 +1,6 @@
 # 🧠 AI SUPPORT CENTER
 
-## Build. Automate. Monetize with AI.
+## Build. Automate. Monetize with AI. Scale with AI.
 
 🚀 We help beginners turn AI into real systems, automation, and income in 90 days.
 
