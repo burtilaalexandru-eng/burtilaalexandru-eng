@@ -1,16 +1,56 @@
-## Hi there 👋
+# 🧠 AI SUPPORT CENTER
 
-<!--
-**burtilaalexandru-eng/burtilaalexandru-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Build. Automate. Monetize with AI.
 
-Here are some ideas to get you started:
+🚀 We help beginners turn AI into real systems, automation, and income in 90 days.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⚡ What You Get
+
+✔ Step-by-step AI learning (no confusion)  
+✔ Real systems (not just theory)  
+✔ AI Chat Assistant (private tool)  
+✔ Automation strategies that actually work  
+
+---
+
+## 🔥 What We Do
+
+- Build AI systems for real use  
+- Automate workflows and businesses  
+- Help you create income with AI  
+- 1:1 guidance and support  
+
+---
+
+## 🚀 Start Here
+
+👉 https://ai-support-center.vercel.app  
+
+---
+
+## 💼 Work With Me
+
+- 1:1 AI Consulting  
+- Automation Setup  
+- AI Business Systems  
+
+---
+
+## 📩 Contact
+
+📱 WhatsApp: +447850910865  
+📧 Email: burtilaalexandru@gmail.com  
+
+---
+
+## 🎯 Mission
+
+Transform beginners into profitable AI users in 90 days.
+
+---
+
+## 🧠 AI BRAIN PRO (Coming / Private)
+
+Access advanced AI systems, automation tools, and income strategies.
